@@ -1,0 +1,8 @@
+{
+  "name": "swell-tech-guy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node worker/build.mjs"
+  }
+}
